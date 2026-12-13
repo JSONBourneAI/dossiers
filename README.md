@@ -6,6 +6,7 @@ Technical documentation, architecture specifications, and system guardrails for 
 
 - **Blueprint Vault:** [https://jsonbourneai.com](https://jsonbourneai.com)
 - **Video Briefings:** [https://jsonbourneai.com/youtube](https://jsonbourneai.com/youtube)
+- **Weekly Briefing (Free):** [https://jsonbourneai.com/subscribe](https://jsonbourneai.com/subscribe)
 
 ---
 
@@ -13,8 +14,8 @@ Technical documentation, architecture specifications, and system guardrails for 
 
 | ID | Mission Title | Stack | Status | Documentation | Blueprint (.json) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **#01** | First Autonomous AI Agent | n8n, Gemini / OpenAI, Gmail, Notion | `DECLASSIFIED` | [Read Docs](./01-first-agent/README.md) | [Download Blueprint](https://jsonbourneai.com/dossier-01) |
-| **#02** | $0 Unlimited Local AI Stack | Docker, n8n Self-Hosted, Webhooks | `LOCKED` | Incoming | Incoming |
+| **#01** | Your First Autonomous AI Agent | n8n, OpenAI / Gemini, Gmail, Notion | `DECLASSIFIED` | [Read Docs](./01-first-agent/README.md) | [Download Blueprint](https://jsonbourneai.com/dossier-01) |
+| **#02** | $0 Unlimited Local AI Stack | Docker, n8n Self-Hosted, Ollama | `LOCKED` | Incoming | Incoming |
 
 ---
 
@@ -24,3 +25,5 @@ Technical documentation, architecture specifications, and system guardrails for 
 2. Open your **n8n** instance (self-hosted Docker or n8n Cloud).
 3. Click the top-right menu (`...`) -> **Import from File** and select the downloaded dossier.
 4. Connect your API credentials as documented in the mission folder and run the verification test prompt.
+
+> **Security Notice:** Raw importable `.json` workflow blueprints are distributed via the Vault links above rather than committed to this public repository. Never commit `.env` files, Webhook URLs, or live API keys when forking workflows.
