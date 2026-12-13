@@ -1,4 +1,4 @@
-![JSONBourneAI](./assets/header.jpg)
+![JSONBourneAI](https://static.jsonbourneai.com/static/github.jpeg?v=1)
 
 # JSONBourneAI // Declassified Dossiers
 
