@@ -2,7 +2,7 @@
 
 - **Status:** `DECLASSIFIED // v1.0`
 - **Runtime:** n8n (Self-Hosted Docker or n8n Cloud)
-- **Blueprint Download (.json):** [https://jsonbourneai.com/dossier-01](https://jsonbourneai.com/dossier-01)
+- **Blueprint Download (.json):** [https://jsonbourneai.com/01/dossier01](https://jsonbourneai.com/01/dossier01)
 - **Video Walkthrough:** [https://jsonbourneai.com/youtube](https://jsonbourneai.com/youtube)
 - **Weekly Drops (Free):** [https://jsonbourneai.com/subscribe](https://jsonbourneai.com/subscribe)
 
@@ -12,7 +12,7 @@
 
 Linear email automations fail as soon as incoming formatting changes. **Dossier #01** deploys a tool-calling AI agent inside n8n that connects a built-in chat interface to an LLM brain, conversational window memory, unread Gmail filtering, anti-hallucination system guardrails, and autonomous Notion task creation via dynamic `$fromAI()` expressions.
 
-> **Distribution Policy:** The import-ready `dossier-01-first-agent.json` blueprint is distributed via [https://jsonbourneai.com/dossier-01](https://jsonbourneai.com/dossier-01) and is intentionally excluded from this public documentation repository.
+> **Distribution Policy:** The import-ready `dossier-01-first-agent.json` blueprint is distributed via [https://jsonbourneai.com/01/dossier01](https://jsonbourneai.com/01/dossier01) and is intentionally excluded from this public documentation repository.
 
 ---
 
@@ -69,7 +69,7 @@ You are an autonomous executive assistant. Check unread emails using the Gmail t
 
 ## Deployment & Verification
 
-1. Download the `.json` blueprint from [https://jsonbourneai.com/dossier-01](https://jsonbourneai.com/dossier-01).
+1. Download the `.json` blueprint from [https://jsonbourneai.com/01/dossier01](https://jsonbourneai.com/01/dossier01).
 2. Open your n8n instance, create a new workflow, click the top-right menu (`...`), and select **Import from File**.
 3. Attach your LLM credentials to `OpenAI Chat Model` (`gpt-4o-mini` or Gemini Flash via OpenAI-compatible Base URL).
 4. Attach your Gmail OAuth2 credential to `Get Unread Emails`.
