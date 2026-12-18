@@ -17,7 +17,6 @@ Technical documentation, architecture specifications, and system guardrails for 
 | ID | Mission Title | Stack | Status | Documentation | Blueprint (.json) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **#01** | Your First Autonomous AI Agent | n8n, OpenAI / Gemini, Gmail, Notion | `DECLASSIFIED` | [Read Docs](./s01/01-first-agent/README.md) | [Download Blueprint](https://jsonbourneai.com/01/dossier01) |
-| **#02** | $0 Unlimited Local AI Stack | Docker, n8n Self-Hosted, Ollama | `LOCKED` | Incoming | Incoming |
 
 ---
 
