@@ -1,10 +1,14 @@
+<!-- github-only-start -->
+> **Formatted Web Documentation:** Browse all declassified guides with copy-ready code blocks at [https://jsonbourneai.com](https://jsonbourneai.com).
+<!-- github-only-end -->
+
 ![JSONBourneAI](https://static.jsonbourneai.com/static/github.jpeg?v=2)
 
 # JSONBourneAI // Declassified Dossiers
 
 Technical documentation, architecture specifications, and system guardrails for autonomous AI agents and zero-budget n8n automation workflows.
 
-- **Blueprint Vault:** [https://jsonbourneai.com](https://jsonbourneai.com)
+- **Blueprint Vault & Web Docs:** [https://jsonbourneai.com](https://jsonbourneai.com)
 - **Video Briefings:** [https://jsonbourneai.com/youtube](https://jsonbourneai.com/youtube)
 - **Weekly Briefing (Free):** [https://jsonbourneai.com/subscribe](https://jsonbourneai.com/subscribe)
 
@@ -16,7 +20,7 @@ Technical documentation, architecture specifications, and system guardrails for 
 
 | ID | Mission Title | Stack | Status | Documentation | Blueprint (.json) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **#01** | Your First Autonomous AI Agent | n8n, OpenAI / Gemini, Gmail, Notion | `DECLASSIFIED` | [Read Docs](./s01/01-first-agent/README.md) | [Download Blueprint](https://jsonbourneai.com/01/dossier01) |
+| **#01** | Your First Autonomous AI Agent | n8n, OpenAI / Gemini, Gmail, Notion | `DECLASSIFIED` | [Web Guide](https://jsonbourneai.com/01/dossier01/docs/first-autonomous-ai-agent) / [Markdown](./s01/01-first-agent/README.md) | [Download Blueprint](https://jsonbourneai.com/01/dossier01) |
 | **#02** | $0 Self-Hosted n8n Docker Stack | Docker, n8n Self-Hosted, Ollama | `LOCKED` | Drops 2026-12-22 | Incoming |
 
 ---

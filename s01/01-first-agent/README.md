@@ -1,3 +1,8 @@
+<!-- github-only-start -->
+> **Read the formatted guide on [jsonbourneai.com](https://jsonbourneai.com/01/dossier01/docs/first-autonomous-ai-agent)** -- includes copy-ready code blocks and the full architecture walkthrough.
+> **Blueprint Pack (.json):** [https://jsonbourneai.com/01/dossier01](https://jsonbourneai.com/01/dossier01)
+<!-- github-only-end -->
+
 # Dossier #01: Your First Autonomous AI Agent
 
 - **Status:** `DECLASSIFIED // v1.0`
